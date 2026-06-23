@@ -103,20 +103,24 @@ nav.navbar a.navbar-brand{
 }
 nav.navbar .navbar-nav .nav-link.navbar-link {
   font-weight: 400;
-color: white;
+color: white !important;
 letter-spacing: 0.8px;
 padding: 0 25 px;
 font-size: 18px;
 opacity: 0.75;
 }
-nav.bar .navbar-nav a.nav-link.navbar-link:hover,
-nav.bar .navbar-nav a.nav-link.navbar-link.active{
+nav.navbar .navbar-nav a.nav-link.navbar-link:hover,
+nav.navbar .navbar-nav a.nav-link.navbar-link.active {
   opacity:1;
 }
 span.navbar-text{
   display:flex;
   align-items:centre;
   
+}
+.social-icon{
+  display: flex;
+  align-items: center;
 }
 .social-icon a{
   width: 42px;
