@@ -7,7 +7,7 @@ import headerImg from "../assets/img/header-img.svg";
 export const Banner  = () => {
     const [loopNum,setLoopNum] = useState(0);
     const [isDeleting,setIsDeleting]=useState(false)
-    const toRotate = ["web Developer","web Designer","UX Designer"];
+    const toRotate = ["web developer","BSc physics graduate","BSc honours physics student"];
     const[text,setText]=useState('');
     const [delta,setDelta] =useState(300 -Math.random() * 100);
     const [index, setIndex] = useState(1);
@@ -47,10 +47,13 @@ export const Banner  = () => {
             <span className="tagline">
                 Welcome to my Portfolio
                 <h1>
-                  {'Hy I am Mpho Mabushe ' } 
+                  {'Hy I am Mpho Mabushe, a ' } 
                   <span className="wrap">{text}</span>
                   <p>
-                    mdhg jfjh irhrfuh hhgfg fgfgyf trwyfruf hhuhhh bfhueuj
+               I'm a beginner software developer. 
+            I thrive on the challenge of bringing website ideas to life,
+          enjoying the process of transforming code into functional, 
+             usable experiences.
                   </p>
                   <button onClick={()=> console.log('connect')}>
                     Let's connect <ArrowRightCircle size={25} />

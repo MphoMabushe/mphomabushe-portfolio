@@ -28,7 +28,7 @@ const responsive = {
   }
 };
 return(
-    <section className='skill' id='skils'>
+    <section className='skill' id='skills'>
        <Container>
        <Row>
         <Col>
@@ -37,24 +37,24 @@ return(
                 Skills
             </h2>
             <p>
-                hfhje kdhwgd lhwfr qwdgfj jdjsks jqhdtrb hdgwgfsh ndhdgfh jwuqtd <br></br> lohwvfw gwqgj gqfsvh hwuwwuhd hsgsgjw dgqtdywu hdgfdwue hddgfqyeu hdgdtwuwh hdgdgd
+            Through hands-on project experience and continuous learning I've acquired a strong foundation in web development skills.I specialise in building clean  and responsive user interfaces.
                 </p>
                 <Carousel responsive={responsive} infinite ={true} className='skill slider'>
                     <div className='item'>
                         <img src={meter1} alt='image'/>
-                        <h5>Web Develeopment</h5>
+                        <h5>Html</h5>
                     </div>
                      <div className='item'>
                         <img src={meter1} alt='image'/>
-                        <h5>Web Develeopment</h5>
+                        <h5>CSS</h5>
                     </div> 
                     <div className='item'>
                         <img src={meter2} alt='image'/>
-                        <h5>Web Develeopment</h5>
+                        <h5>Java Script</h5>
                     </div> 
                     <div className='item'>
                         <img src={meter3} alt='image'/>
-                        <h5>Web Develeopment</h5>
+                        <h5>React</h5>
                     </div>
                 </Carousel>
             </div>

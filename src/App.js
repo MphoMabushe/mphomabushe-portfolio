@@ -9,7 +9,7 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 
 function App() {
-  return (
+  return ( 
     <div className="App">
       <NavBar/>
       <Banner/>

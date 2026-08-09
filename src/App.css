@@ -118,8 +118,16 @@ span.navbar-text{
   align-items:center;
   
 }
+.social-icon img.new-icon{
+  font-weight: 700;
+  font-size: 10px;
+  padding-top: 5px;
+ width:24px;
+ height: 30px;
+}
 .social-icon{
   display: flex;
+  justify-content: center;
   align-items: center;
 
 }
@@ -159,7 +167,7 @@ transition: 0.3s ease-in-out;
 .navbar-text button span{
   z-index: 1;
 }
-.navbar-text button{
+.navbar-text button {
   font-family:"700";
 color: #fff;
 border: 1px solid #fff; 
