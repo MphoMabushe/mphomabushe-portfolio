@@ -4,7 +4,6 @@ import {Container, Row, Col} from "react-bootstrap";
 import meter1 from "../assets/img/meter1.svg";
 import meter2 from "../assets/img/meter2.svg";
 import meter3 from "../assets/img/meter3.svg";
-import colorShap from  "../assets/img/color-sharp.png"
 
 
 export const Skills = () =>{
@@ -41,19 +40,19 @@ return(
                 </p>
                 <Carousel responsive={responsive} infinite ={true} className='skill slider'>
                     <div className='item'>
-                        <img src={meter1} alt='image'/>
+                        <img src={meter1} alt=''/>
                         <h5>Html</h5>
                     </div>
                      <div className='item'>
-                        <img src={meter1} alt='image'/>
+                        <img src={meter1} alt=''/>
                         <h5>CSS</h5>
                     </div> 
                     <div className='item'>
-                        <img src={meter2} alt='image'/>
+                        <img src={meter2} alt=''/>
                         <h5>Java Script</h5>
                     </div> 
                     <div className='item'>
-                        <img src={meter3} alt='image'/>
+                        <img src={meter3} alt=''/>
                         <h5>React</h5>
                     </div>
                 </Carousel>
@@ -61,7 +60,6 @@ return(
             </Col>
        </Row>
        </Container>
-       <img className='background-image-left' src='{colourShap' alt=''/>
        </section>
 );
 }

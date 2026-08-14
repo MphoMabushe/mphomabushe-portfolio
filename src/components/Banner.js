@@ -1,6 +1,5 @@
 import { useState,useEffect } from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import {ArrowRightCircle} from "react-bootstrap-icons";
 import headerImg from "../assets/img/headerimg.png";
 
 
@@ -9,14 +8,14 @@ export const Banner  = () => {
     const [isDeleting,setIsDeleting]=useState(false)
     const toRotate = ["web developer","BSc physics graduate","BSc honours physics student"];
     const[text,setText]=useState('');
-    const [delta,setDelta] =useState(300 -Math.random() * 100);
-    const [index, setIndex] = useState(1);
-    const period =2000 ;
+    const[index,setIndex]=useState(1);
+    const period =2000;
+    const[delta,setDelta]=useState(300-Math.random()*100)
 
-    useEffect(()=>{
+      useEffect(()=>{
         let ticker = setInterval(()=>{
         tick();
-        },delta)
+        },delta);
 
         return ()=> {clearInterval(ticker)};
        },[text])
@@ -24,7 +23,7 @@ export const Banner  = () => {
     const tick = ()=>{
         let i = loopNum % toRotate.length
         let fullText = toRotate[i] 
-        let updatedText = isDeleting ? fullText.substring(0, text.length -1): fullText.substring (0,text.length +1)
+        let updatedText = isDeleting ? fullText.substring(0, text.length -1): fullText.substring (0,text.length +1);
         setText(updatedText);
         if (isDeleting) {
            setDelta(prevDelta => prevDelta/2);
