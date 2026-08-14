@@ -61,7 +61,7 @@ return(
             </Col>
        </Row>
        </Container>
-       <img className='background-image-left' src='{colourSharp' alt=''/>
+       <img className='background-image-left' src='{colourShap' alt=''/>
        </section>
 );
 }

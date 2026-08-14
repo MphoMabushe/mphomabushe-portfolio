@@ -48,7 +48,7 @@ const projects3 =[
                Projects 
             </h2>
             <p>
-               Here is a selection of my recent work ,showcasing my ability to build dynamic and responsive websites
+               These are a selection of my recent work ,showcasing my ability to build dynamic and responsive websites
                </p>
                <Tab.Container id="projects-tabs" defaultActiveKey="first">
              <Nav variant="pills"  className="nav-pills mb-5 justify-content align-items-center" id="pills-tab">

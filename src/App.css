@@ -177,7 +177,12 @@ margin-left: 18px;
 position: relative;
 background-color: transparent;
 transition: 0.3s ease-in-out;
+
 } 
+.navbar-text button a{
+text-decoration: none;
+color: #fff;
+}
 .navbar-text button span{
 z-index:1;
 }
@@ -251,7 +256,7 @@ nav.navbar .navbar-toggler[aria-expanded =" true"] .navbar-toggler-icon{
 .banner {
   margin-top: 0;
   padding: 260px 0 100px 0;
-  background-image: url('./assets//img/banner-bg.png');
+  background-color: #121212;
   background-size: cover;
   background-position: top centre;
   background-repeat: no-repeat;
@@ -286,26 +291,7 @@ nav.navbar .navbar-toggler[aria-expanded =" true"] .navbar-toggler-icon{
   line-height: 1.5em;
   width: 96%;
 }
-.banner button{
-  color: #fff;
-  font-weight: 700;
-  font-size: 20px;
-  margin-top: 60px;
-  letter-spacing: 0.8px;
-  display: flex;
-  align-items: centre;
 
-}
-
-.banner button svg{
-  font-size: 25px;
-  margin-left: 10px;
-  transition: 0.3s ease in out;
-  line-height: 1;
-}
-.banner button:hover svg {
-  margin-left: 25px;
-}
 .banner img{
   animation: updown 3s linear infinite;
 }

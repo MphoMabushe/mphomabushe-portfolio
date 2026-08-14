@@ -1,7 +1,7 @@
 import { useState,useEffect } from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import {ArrowRightCircle} from "react-bootstrap-icons";
-import headerImg from "../assets/img/header-img.svg";
+import headerImg from "../assets/img/headerimg.png";
 
 
 export const Banner  = () => {
@@ -55,9 +55,6 @@ export const Banner  = () => {
           enjoying the process of transforming code into functional, 
              usable experiences.
                   </p>
-                  <button onClick={()=> console.log('connect')}>
-                    Let's connect <ArrowRightCircle size={25} />
-                  </button>
                 </h1>
             </span>
              </Col>
